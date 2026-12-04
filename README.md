@@ -1,5 +1,7 @@
 # DitDah
 
+> Development continues here after Kiroween 2026. The version submitted to Kiroween is frozen at [kevinlionel874/ditdah](https://github.com/kevinlionel874/ditdah) until winners are announced on 2027-02-03.
+
 **Type with one button.** DitDah is an open-source assistive keyboard that uses Morse code. The goal: anyone who can press one thing — a big button by hand, the same button on the floor with a foot, two switches, any switch with a 3.5mm plug, or a sip and a puff on a tube — can type on any computer, with no driver and no special software.
 
 Commercial switch-access systems are expensive and often tied to one app. Morse code is from the 1840s, and it is still one of the fastest ways to type when you can reliably control only one or two movements. DitDah pairs it with cheap parts (about $90 for the prototype device) and a free web app that reads your text aloud and uses AI to predict the word you are typing, so every word takes fewer presses.
